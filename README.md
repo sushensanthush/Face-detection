@@ -9,6 +9,10 @@ A beginner-friendly Python project that detects human faces in images using Open
 
 ---
 
+## Preview
+
+![Project Screenshot](screenshot.png)
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -285,7 +289,7 @@ sudo apt-get install python3-tk
 
 **What is a Haar Cascade Classifier?**
 
-It is a machine learning-based method for object detection, introduced by Viola and Jones in 2001. It works by scanning an image with a sliding window and checking for patterns (called Haar features) that are characteristic of human faces — for example, the fact that eye regions are darker than the forehead, or that the nose bridge is brighter than the sides. The model in this project was pre-trained by the OpenCV team and is ready to use with no additional setup.
+It is a machine learning-based method for object detection, introduced by Viola and Jones in 2001. It works by scanning an image with a sliding window and checking for patterns (called Haar features) that are characteristic of human faces. for example, the fact that eye regions are darker than the forehead, or that the nose bridge is brighter than the sides. The model in this project was pre-trained by the OpenCV team and is ready to use with no additional setup.
 
 **What is BGR vs RGB?**
 
@@ -297,7 +301,7 @@ A grayscale image has a single channel representing brightness, compared to thre
 
 **What is a NumPy array in the context of images?**
 
-When OpenCV loads an image, it stores it as a NumPy array — essentially a 3D grid of numbers. The dimensions represent height, width, and color channels. Each pixel is a set of three numbers (one per channel) ranging from 0 to 255. All image manipulations in OpenCV, including drawing rectangles and converting colors, are operations on this array.
+When OpenCV loads an image, it stores it as a NumPy array, essentially a 3D grid of numbers. The dimensions represent height, width, and color channels. Each pixel is a set of three numbers (one per channel) ranging from 0 to 255. All image manipulations in OpenCV, including drawing rectangles and converting colors, are operations on this array.
 
 ---
 
@@ -316,4 +320,4 @@ face-detection/
 
 This project is open source and available under the [MIT License](LICENSE).
 
-Document Created & Developed by Sushen Santhush
+Developed by Sushen Santhush
